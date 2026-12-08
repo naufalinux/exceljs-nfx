@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+- `WorkbookReader` (streaming) now rejects with `FILE_ENDED` on truncated XLSX input instead of hanging, and cleans up temp files.
+- Require `unzipper/lib/parse` directly so `fs-extra` is no longer loaded at `require('exceljs')` time.
+- Raise minimums to `tmp ^0.2.7` and `fast-csv ^4.3.6` (path traversal / DoS advisories in older ranges).
+- `lib/utils/uuid.js` passes ESLint, uses `crypto.randomUUID` when available; added tests.
+- Streaming reader no longer ends early on unzipper's premature `end` event (fixes lost shared strings, e.g. issue 1328) and no longer leaks temp files/fds or crashes on unhandled entry errors when input is cut mid-stream.
+- Fix broken links in `docs/`.
+
+### Changed
+- `engines.node` is now `>=14.14.0` (required by `fs-extra`, a dependency of `unzipper@0.12`).
+
 ## 4.4.1 - 2026-12-08
 
 ### Security

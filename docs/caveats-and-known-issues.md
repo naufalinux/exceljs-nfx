@@ -4,7 +4,7 @@
 
 Before publishing this module, the source code is transpiled and otherwise processed
 before being placed in a dist/ folder.
-This README identifies two files - a browserified bundle and minified version.
+The README identifies two files - a browserified bundle and minified version.
 No other contents of the dist/ folder are guaranteed in any way other than the file
 specified as "main" in the package.json
 

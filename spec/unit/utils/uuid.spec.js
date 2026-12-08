@@ -1,4 +1,4 @@
-const {v4} = require('../../../lib/utils/uuid');
+const {v4} = verquire('utils/uuid');
 
 describe('utils/uuid', () => {
   it('generates RFC 4122 v4 ids', () => {
