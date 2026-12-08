@@ -1,6 +1,6 @@
 {
   "name": "exceljs",
-  "version": "4.4.0",
+  "version": "4.4.1",
   "description": "Excel Workbook Manager - Read and Write xlsx and csv Files.",
   "private": false,
   "license": "MIT",
@@ -24,6 +24,8 @@
     "excel.js",
     "LICENSE",
     "README.md",
+    "CHANGELOG.md",
+    "docs",
     "README_zh.md",
     "index.ts",
     "index.d.ts"
