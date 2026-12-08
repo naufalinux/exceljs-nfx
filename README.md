@@ -18,7 +18,7 @@ Reverse engineered from Excel spreadsheet files as a project.
 This fork is not published to npm. Install it from a GitHub release tarball:
 
 ```shell
-npm install https://github.com/naufalinux/exceljs-nfx/releases/download/v4.4.1/exceljs-4.4.1.tgz
+npm install https://github.com/naufalinux/exceljs-nfx/releases/download/v4.4.2/exceljs-4.4.2.tgz
 ```
 
 Or straight from the repository (requires building `dist/` with `npm run build` for browser bundles):
