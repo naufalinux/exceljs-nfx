@@ -6,15 +6,28 @@ Read, manipulate and write spreadsheet data and styles to XLSX and JSON.
 
 Reverse engineered from Excel spreadsheet files as a project.
 
+> This is a fork of [exceljs/exceljs](https://github.com/exceljs/exceljs) (upstream) with security dependency updates
+> and slimmed-down docs. See [CHANGELOG.md](CHANGELOG.md) for differences from upstream 4.4.0.
+
 # Translations
 
 * [中文文档](README_zh.md)
 
 # Installation
 
+This fork is not published to npm. Install it from a GitHub release tarball:
+
 ```shell
-npm install exceljs
+npm install https://github.com/naufalinux/exceljs-nfx/releases/download/v4.4.1/exceljs-4.4.1.tgz
 ```
+
+Or straight from the repository (requires building `dist/` with `npm run build` for browser bundles):
+
+```shell
+npm install github:naufalinux/exceljs-nfx
+```
+
+For the upstream release on npm, use `npm install exceljs` instead.
 
 # Contributions
 
