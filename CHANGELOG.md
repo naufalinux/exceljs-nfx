@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 4.4.2 - 2026-12-08
 
 ### Fixed
 - `WorkbookReader` (streaming) now rejects with `FILE_ENDED` on truncated XLSX input instead of hanging, and cleans up temp files.
