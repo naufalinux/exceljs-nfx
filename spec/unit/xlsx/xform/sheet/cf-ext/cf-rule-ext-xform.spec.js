@@ -88,4 +88,13 @@ const expectations = [
 
 describe('CfRuleExtXform', () => {
   testXformHelper(expectations);
+
+  it('generates an uppercase braced v4 x14Id in prepare()', () => {
+    const xform = new CfRuleExtXform();
+    const model = {type: 'iconSet', iconSet: '3Triangles'};
+    xform.prepare(model);
+    expect(model.x14Id).to.match(
+      /^\{[0-9A-F]{8}-[0-9A-F]{4}-4[0-9A-F]{3}-[89AB][0-9A-F]{3}-[0-9A-F]{12}\}$/
+    );
+  });
 });

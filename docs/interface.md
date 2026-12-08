@@ -1420,7 +1420,7 @@ Note: If you want to fill a cell using the `solid` pattern, then you don't need 
 See example above for cell `A3` with a `solid` pattern and a coral `fgColor`.
 
 
-**Valid Pattern Types**
+<a id="valid-pattern-types"></a>**Valid Pattern Types**
 
 * none
 * solid
@@ -1463,7 +1463,7 @@ Take care with this fill to be sure it is supported by the target XLSX viewers.
 
 Individual cells now support rich text or in-cell formatting.
  Rich text values can control the font properties of any number of sub-strings within the text value.
- See <a href="font">Fonts</a> for a complete list of details on what font properties are supported.
+ See <a href="#fonts">Fonts</a> for a complete list of details on what font properties are supported.
 
 ```javascript
 
